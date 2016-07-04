@@ -41,9 +41,11 @@ one, two = 1, 2
   `attr_writer`s, and `attr_accessor`s.
 * Order class methods above instance methods.
 * Prefer method invocation over instance variables.
+* Avoid at all cost to make a method longer than 10LOC.
+
 
 ## Rails
 
 * Don't use `before_action` especially multiple actions, use explicit functions.
 * For configuration, create a yaml file in config/ and parse it in an initializer.
-* Place login in services.
+* Place logic in services/. Please use [Interactor](https://github.com/collectiveidea/interactor).
