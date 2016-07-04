@@ -42,7 +42,7 @@ one, two = 1, 2
 * Order class methods above instance methods.
 * Prefer method invocation over instance variables.
 
-== Rails ==
+## Rails
 
 * Don't use `before_action` especially multiple actions, use explicit functions.
 * For configuration, create a yaml file in config/ and parse it in an initializer.
