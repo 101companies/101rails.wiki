@@ -49,3 +49,6 @@ one, two = 1, 2
 * Don't use `before_action` especially multiple actions, use explicit functions.
 * For configuration, create a yaml file in config/ and parse it in an initializer.
 * Place logic in services/. Please use [Interactor](https://github.com/collectiveidea/interactor).
+
+## CSS
+* Don't ever use float yourself, for this kind of layout constraint, refer to the [bootstrap documentation on layout](http://getbootstrap.com/css/#grid)
